@@ -52,6 +52,8 @@ header.nav{position:sticky;top:0;z-index:50;background:var(--navy);border-bottom
 header.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:86px}
 .brand{display:flex;align-items:center;gap:14px}
 .crest{width:58px;height:58px;border-radius:50%;border:2px solid var(--gold);box-shadow:inset 0 0 0 3px var(--navy),inset 0 0 0 4px var(--gold);display:grid;place-items:center;font-family:var(--display);font-weight:700;color:var(--gold-light);font-size:15px;letter-spacing:.06em;background:var(--navy-2);flex:none}
+.calogo{width:74px;height:60px;flex:none;background:#fff;border-radius:6px;padding:4px 5px;display:grid;place-items:center;box-shadow:0 0 0 1px rgba(214,185,140,.55),0 4px 14px rgba(0,0,0,.25)}
+.calogo img{width:100%;height:100%;object-fit:contain;display:block}
 .brand b{display:block;font-family:var(--display);font-size:22px;color:var(--white);letter-spacing:.08em;line-height:1.1}
 .brand small{display:block;color:var(--gold);font-size:11px;letter-spacing:.38em;text-transform:uppercase;margin-top:3px}
 nav ul{list-style:none;display:flex;gap:30px;align-items:center}
@@ -201,6 +203,7 @@ footer .newsletter .btn{padding:12px 16px;font-size:11px}
   .hero .frame{inset:12px}
   .brand b{font-size:17px}
   .crest{width:48px;height:48px;font-size:12px}
+  .calogo{width:60px;height:48px;padding:3px 4px}
   .topbar .loc{display:none}
   .brand small{letter-spacing:.2em;font-size:10px}
 }
@@ -219,7 +222,7 @@ footer .newsletter .btn{padding:12px 16px;font-size:11px}
 <header class="nav">
   <div class="wrap">
     <a class="brand" href="#top">
-      <div class="crest">KPB</div>
+      <div class="calogo"><img src="ca-india-logo.png" alt="CA India logo" width="360" height="286"></div>
       <div><b>K.P. BHANSALI &amp; CO.</b><small>Chartered Accountants</small></div>
     </a>
     <button class="menu-toggle" aria-label="Open menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
@@ -401,7 +404,7 @@ footer .newsletter .btn{padding:12px 16px;font-size:11px}
   <div class="wrap">
     <div class="cols">
       <div>
-        <div class="brand" style="margin-bottom:18px"><div class="crest">KPB</div><div><b>K.P. BHANSALI &amp; CO.</b><small>Chartered Accountants · Est. 1981</small></div></div>
+        <div class="brand" style="margin-bottom:18px"><div class="calogo"><img src="ca-india-logo.png" alt="CA India logo" width="360" height="286"></div><div><b>K.P. BHANSALI &amp; CO.</b><small>Chartered Accountants · Est. 1981</small></div></div>
         <p>708-709-710 Everest Complex, Subhash Road, Opp. Shastri Ground, Rajkot – 360001</p>
         <a class="li-btn" href="https://www.linkedin.com/company/bhansali-consultants-private-limited/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg> Follow us on LinkedIn</a>
       </div>
