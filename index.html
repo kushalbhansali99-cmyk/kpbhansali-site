@@ -68,15 +68,15 @@ nav .btn{padding:11px 20px;color:var(--navy-deep)}
 .hero .frame{position:absolute;z-index:1;inset:28px;border:1px solid rgba(214,185,140,.45);pointer-events:none}
 .hero .frame::before{content:"";position:absolute;inset:6px;border:1px solid rgba(214,185,140,.2)}
 .hero .wrap{position:relative;z-index:1;padding:130px 24px 180px}
-.hero-photo{position:absolute;inset:0;background:url("skyline.jpg") center center/cover no-repeat;opacity:.42;pointer-events:none;mix-blend-mode:luminosity}
-.hero-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,23,42,.45) 0%,rgba(30,41,59,.2) 45%,rgba(15,23,42,.55) 100%);pointer-events:none}
+.hero-photo{position:absolute;inset:0;background:url("hero-d.jpg") center center/cover no-repeat;opacity:1;pointer-events:none}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,23,42,.6) 0%,rgba(15,23,42,.4) 45%,rgba(15,23,42,.7) 100%);pointer-events:none}
 .hero-photo{animation:heroDrift 32s ease-in-out infinite alternate;will-change:transform}
 @keyframes heroDrift{0%{transform:scale(1.02) translate3d(0,0,0)}50%{transform:scale(1.12) translate3d(-1.5%,-2.5%,0)}100%{transform:scale(1.18) translate3d(1.5%,-4%,0)}}
 .hero-shade::after{content:"";position:absolute;top:-20%;bottom:-20%;left:-60%;width:45%;background:linear-gradient(105deg,transparent 0%,rgba(236,220,192,.09) 45%,rgba(255,255,255,.14) 50%,rgba(236,220,192,.09) 55%,transparent 100%);transform:skewX(-12deg);animation:heroSheen 11s ease-in-out infinite}
 @keyframes heroSheen{0%{left:-60%}55%{left:130%}100%{left:130%}}
 @media (prefers-reduced-motion:reduce){.hero-photo,.hero-shade::after{animation:none}}
-.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;mix-blend-mode:luminosity;pointer-events:none;transition:opacity 1.2s ease}
-.hero.has-video .hero-video{opacity:.45}
+.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;pointer-events:none;transition:opacity 1.2s ease}
+.hero.has-video .hero-video{opacity:1}
 .hero.has-video .hero-photo{opacity:0;transition:opacity 1.2s ease}
 .hero .seal{display:inline-grid;place-items:center;width:120px;height:120px;border-radius:50%;border:2px solid var(--gold);box-shadow:inset 0 0 0 6px var(--navy-deep),inset 0 0 0 7px var(--gold);margin-bottom:26px;font-family:var(--display);color:var(--gold-light);line-height:1.15}
 .hero .seal small{font-size:10px;letter-spacing:.3em;display:block}
@@ -425,7 +425,7 @@ var y=new Date().getFullYear();document.getElementById('yr').textContent=y;docum
 <script>
 (function(){var v=document.querySelector('.hero-video');if(!v)return;
 if(!window.matchMedia('(min-width:768px)').matches||window.matchMedia('(prefers-reduced-motion:reduce)').matches)return;
-v.src='hero-video.mp4';v.addEventListener('playing',function(){v.closest('.hero').classList.add('has-video')},{once:true});
+v.src='hero-video-d.mp4';v.addEventListener('playing',function(){v.closest('.hero').classList.add('has-video')},{once:true});
 var p=v.play();if(p&&p.catch)p.catch(function(){});})();
 </script>
 </body>
